@@ -1,0 +1,42 @@
+[
+    {
+        "teacher_id": 1,
+        "user_id": 2,
+        "teacher_code": "TC01",
+        "fullname": "Somchai Rukdee",
+        "department": "SCT"
+
+    },
+    {
+        "teacher_id": 2,
+        "user_id": 3,
+        "teacher_code": "TC02",
+        "fullname": "Wipa Rukdee",
+        "department": "SCT"
+        
+    },
+    {
+        "teacher_id": 3,
+        "user_id": 4,
+        "teacher_code": "TC03",
+        "fullname": "Prasearh Seachin",
+        "department": "HUSO"
+        
+    },
+    {
+        "teacher_id": 4,
+        "user_id": 5,
+        "teacher_code": "TC04",
+        "fullname": "Napa Jaidee",
+        "department": "EDC"
+
+    },
+    {
+        "teacher_id": 5,
+        "user_id": 6,
+        "teacher_code": "TC05",
+        "fullname": "Anun Hokun",
+        "department": "MS"
+
+    }
+]

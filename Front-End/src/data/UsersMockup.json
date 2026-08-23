@@ -1,0 +1,210 @@
+[
+  {
+    "user_id": 1,
+    "username": "admin01",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "admin",
+    "email": "admin@university.ac.th",
+    "created_at": "2026-01-01T08:00:00Z"
+  },
+  {
+    "user_id": 2,
+    "username": "teacher_somchai",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "teacher",
+    "email": "somchai.t@university.ac.th",
+    "created_at": "2026-01-02T09:00:00Z"
+  },
+  {
+    "user_id": 3,
+    "username": "teacher_วิภา",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "teacher",
+    "email": "wipha.t@university.ac.th",
+    "created_at": "2026-01-02T09:15:00Z"
+  },
+  {
+    "user_id": 4,
+    "username": "teacher_ประเสริฐ",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "teacher",
+    "email": "prasert.t@university.ac.th",
+    "created_at": "2026-01-02T09:30:00Z"
+  },
+  {
+    "user_id": 5,
+    "username": "teacher_นภา",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "teacher",
+    "email": "napha.t@university.ac.th",
+    "created_at": "2026-01-02T09:45:00Z"
+  },
+  {
+    "user_id": 6,
+    "username": "teacher_อนันต์",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "teacher",
+    "email": "anan.t@university.ac.th",
+    "created_at": "2026-01-02T10:00:00Z"
+  },
+  {
+    "user_id": 7,
+    "username": "std66001",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66001@student.university.ac.th",
+    "created_at": "2026-01-10T10:00:00Z"
+  },
+  {
+    "user_id": 8,
+    "username": "std66002",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66002@student.university.ac.th",
+    "created_at": "2026-01-10T10:05:00Z"
+  },
+  {
+    "user_id": 9,
+    "username": "std66003",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66003@student.university.ac.th",
+    "created_at": "2026-01-10T10:10:00Z"
+  },
+  {
+    "user_id": 10,
+    "username": "std66004",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66004@student.university.ac.th",
+    "created_at": "2026-01-10T10:15:00Z"
+  },
+  {
+    "user_id": 11,
+    "username": "std66005",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66005@student.university.ac.th",
+    "created_at": "2026-01-10T10:20:00Z"
+  },
+  {
+    "user_id": 12,
+    "username": "std66006",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66006@student.university.ac.th",
+    "created_at": "2026-01-10T10:25:00Z"
+  },
+  {
+    "user_id": 13,
+    "username": "std66007",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66007@student.university.ac.th",
+    "created_at": "2026-01-10T10:30:00Z"
+  },
+  {
+    "user_id": 14,
+    "username": "std66008",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66008@student.university.ac.th",
+    "created_at": "2026-01-10T10:35:00Z"
+  },
+  {
+    "user_id": 15,
+    "username": "std66009",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66009@student.university.ac.th",
+    "created_at": "2026-01-10T10:40:00Z"
+  },
+  {
+    "user_id": 16,
+    "username": "std66010",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66010@student.university.ac.th",
+    "created_at": "2026-01-10T10:45:00Z"
+  },
+  {
+    "user_id": 17,
+    "username": "std66011",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66011@student.university.ac.th",
+    "created_at": "2026-01-10T10:50:00Z"
+  },
+  {
+    "user_id": 18,
+    "username": "std66012",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66012@student.university.ac.th",
+    "created_at": "2026-01-10T10:55:00Z"
+  },
+  {
+    "user_id": 19,
+    "username": "std66013",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66013@student.university.ac.th",
+    "created_at": "2026-01-10T11:00:00Z"
+  },
+  {
+    "user_id": 20,
+    "username": "std66014",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66014@student.university.ac.th",
+    "created_at": "2026-01-10T11:05:00Z"
+  },
+  {
+    "user_id": 21,
+    "username": "std66015",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66015@student.university.ac.th",
+    "created_at": "2026-01-10T11:10:00Z"
+  },
+  {
+    "user_id": 22,
+    "username": "std66016",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66016@student.university.ac.th",
+    "created_at": "2026-01-10T11:15:00Z"
+  },
+  {
+    "user_id": 23,
+    "username": "std66017",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66017@student.university.ac.th",
+    "created_at": "2026-01-10T11:20:00Z"
+  },
+  {
+    "user_id": 24,
+    "username": "std66018",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66018@student.university.ac.th",
+    "created_at": "2026-01-10T11:25:00Z"
+  },
+  {
+    "user_id": 25,
+    "username": "std66019",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66019@student.university.ac.th",
+    "created_at": "2026-01-10T11:30:00Z"
+  },
+  {
+    "user_id": 26,
+    "username": "std66020",
+    "password_hash": "$2a$12$eImiTXuWVfxh1754/3a7m.1p.w0f0Qj3e1Y5m8G4o3r2s1t0u1v2w",
+    "role": "student",
+    "email": "std66020@student.university.ac.th",
+    "created_at": "2026-01-10T11:35:00Z"
+  }
+]
